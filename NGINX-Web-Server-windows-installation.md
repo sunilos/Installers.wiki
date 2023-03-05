@@ -22,4 +22,7 @@ nginx/Windows runs as a standard console application (not a service), and it can
 * nginx -s reload | changing configuration, starting new worker processes with a new configuration, graceful shutdown of old worker processes
 * nginx -s reopen | re-opening log files
 
+## See more 
+* http://nginx.org/en/docs/windows.html
+
 
