@@ -14,8 +14,6 @@ That's it! You have successfully installed Nginx on Windows. You can now use it 
 
 nginx/Windows runs as a standard console application (not a service), and it can be managed using the following commands:
 
-### Start Server
-
 * start nginx   | start a server
 * nginx -s stop | fast shutdown
 * nginx -s quit | graceful shutdown
@@ -25,4 +23,25 @@ nginx/Windows runs as a standard console application (not a service), and it can
 ## See more 
 * http://nginx.org/en/docs/windows.html
 
+# NGINX redirect server/port
 
+In Nginx, you can redirect traffic from one port to another port using the proxy_pass directive in your configuration file _/conf/nginx.conf_. The proxy_pass directive tells Nginx to forward requests to another server or port. 
+
+Here's an example of how to redirect traffic from port 80 to 9095 and 9097 ports:
+
+`server {`
+
+	`listen       80;`
+	`server_name  localhost;`
+
+	`location /SSOAPI {`
+		`proxy_pass http://localhost:9095/NCSSSO;`
+	`}`
+
+	`location /DOCAPI {`
+		`proxy_pass http://localhost:9097/NCSDOCS;`
+	`}`
+`}`
+
+* http://localhost/SSOAPI  will redirect to http://localhost:9095/NCSSSO
+* http://localhost/DOCAPI  will redirect to http://localhost:9097/NCSDOCS
