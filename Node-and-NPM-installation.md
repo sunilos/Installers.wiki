@@ -1,10 +1,10 @@
 To install npm (Node Package Manager), you need to install Node.js first. npm comes bundled with Node.js, so by installing Node.js, you automatically get npm as well. Here's how you can install npm:
 
-1. Download Node.js: Go to the official Node.js website at https://nodejs.org/ and download the appropriate installer for your operating system. Make sure to choose the LTS (Long Term Support) version, which is recommended for most users.
+1. **Download Node.js: **Go to the official Node.js website at https://nodejs.org/ and download the appropriate installer for your operating system. Make sure to choose the LTS (Long Term Support) version, which is recommended for most users.
 
-1. Run the installer: Once the installer is downloaded, run it and follow the installation wizard. Accept the license agreement and choose the desired installation location if prompted.
+1. **Run the installer:** Once the installer is downloaded, run it and follow the installation wizard. Accept the license agreement and choose the desired installation location if prompted.
 
-1. Verify installation: After the installation is complete, you can verify that Node.js and npm are properly installed by opening a terminal or command prompt and typing the following commands:
+1. **Verify installation:** After the installation is complete, you can verify that Node.js and npm are properly installed by opening a terminal or command prompt and typing the following commands:
 
 `node -v`
 
