@@ -1,1 +1,5 @@
-Tutorial to install development [Wiki](https://github.com/sunilos/Installers/wiki) and tools 
+Installation instructions
+
+1. MongoDB
+1. NGINX
+1. Node/NPM
